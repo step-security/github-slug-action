@@ -7,7 +7,7 @@ jobs:
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: rlespinasse/github-slug-action@v5
+      - uses: step-security/github-slug-action@v5
       - name: Output
         run: |
           echo "Partial variables"
