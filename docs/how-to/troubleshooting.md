@@ -27,7 +27,6 @@ Download action repository 'step-security/github-slug-action@GIT_REFERENCE'
 If the `GIT_REFERENCE` value is:
 
 - `v4.x` or after: following the [end-of-life for a branch](../../SECURITY.md#end-of-life-of-a-branch) security process, this branch may have been deleted.
-- `master`: this branch no longer exists. Read more on the corresponding issue ([EOL issue][issue-15]).
 
 Use the current **major tag** `v5` or a specific version tag (see [releases][releases]) to fix your workflow.
 
@@ -52,5 +51,4 @@ steps:
 
 [naming-conventions]: https://docs.github.com/en/actions/reference/workflows-and-actions/variables#naming-conventions-for-configuration-variables
 [default-environment-variables]: https://docs.github.com/en/actions/reference/workflows-and-actions/variables#default-environment-variables
-[issue-15]: https://github.com/rlespinasse/github-slug-action/issues/15
 [releases]: https://github.com/step-security/github-slug-action/releases
