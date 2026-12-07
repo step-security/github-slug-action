@@ -1,6 +1,6 @@
 name: "GitHub Slug Action"
 description: "GitHub Action to expose slug value of environment variables inside your GitHub workflow"
-author: 'step-security'
+author: "step-security"
 branding:
   icon: "minimize"
   color: "blue"

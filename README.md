@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-next-line MD041 -->
 [![StepSecurity Maintained Action](https://raw.githubusercontent.com/step-security/maintained-actions-assets/main/assets/maintained-action-banner.png)](https://docs.stepsecurity.io/actions/stepsecurity-maintained-actions)
 
 # GitHub Slug Action
@@ -29,29 +30,29 @@ steps:
 
 ## Inputs
 
-| Input | Default | Description |
-| ----- | ------- | ----------- |
-| `prefix` | `""` | Value prepended to each generated variable name |
-| `slug-maxlength` | `63` | Max length of slugified values (`"nolimit"` to disable) |
-| `short-length` | _(Git default)_ | Length of short SHA values (minimum `4`) |
+| Input            | Default         | Description                                             |
+| ---------------- | --------------- | ------------------------------------------------------- |
+| `prefix`         | `""`            | Value prepended to each generated variable name         |
+| `slug-maxlength` | `63`            | Max length of slugified values (`"nolimit"` to disable) |
+| `short-length`   | _(Git default)_ | Length of short SHA values (minimum `4`)                |
 
 See the [inputs reference](docs/reference/inputs.md) for details.
 
 ## Available Variables
 
-| Variable | Type | Description |
-| -------- | ---- | ----------- |
-| [GITHUB_REF_POINT](docs/reference/variables.md#github_ref_point) | Enhanced | Branch or tag name (consistent across event types) |
-| [GITHUB_REPOSITORY_OWNER_PART](docs/reference/variables.md#github_repository_owner_part) | Partial | Owner extracted from repository |
-| [GITHUB_REPOSITORY_NAME_PART](docs/reference/variables.md#github_repository_name_part) | Partial | Repository name extracted from repository |
-| [GITHUB_REPOSITORY_SLUG](docs/reference/variables.md#github_repository_slug) | Slug | The owner and repository name |
-| [GITHUB_REF_SLUG](docs/reference/variables.md#github_ref_slug) | Slug | The branch or tag ref |
-| [GITHUB_REF_NAME_SLUG](docs/reference/variables.md#github_ref_name_slug) | Slug | The branch or tag name shown on GitHub |
-| [GITHUB_HEAD_REF_SLUG](docs/reference/variables.md#github_head_ref_slug) | Slug | PR head branch |
-| [GITHUB_BASE_REF_SLUG](docs/reference/variables.md#github_base_ref_slug) | Slug | PR base branch |
-| [GITHUB_EVENT_REF_SLUG](docs/reference/variables.md#github_event_ref_slug) | Slug | Webhook Git ref |
-| [GITHUB_SHA_SHORT](docs/reference/variables.md#github_sha_short) | Short | Shortened commit SHA |
-| [GITHUB_EVENT_PULL_REQUEST_HEAD_SHA_SHORT](docs/reference/variables.md#github_event_pull_request_head_sha_short) | Short | Shortened PR head commit SHA |
+| Variable                                                                                                         | Type     | Description                                        |
+| ---------------------------------------------------------------------------------------------------------------- | -------- | -------------------------------------------------- |
+| [GITHUB_REF_POINT](docs/reference/variables.md#github_ref_point)                                                 | Enhanced | Branch or tag name (consistent across event types) |
+| [GITHUB_REPOSITORY_OWNER_PART](docs/reference/variables.md#github_repository_owner_part)                         | Partial  | Owner extracted from repository                    |
+| [GITHUB_REPOSITORY_NAME_PART](docs/reference/variables.md#github_repository_name_part)                           | Partial  | Repository name extracted from repository          |
+| [GITHUB_REPOSITORY_SLUG](docs/reference/variables.md#github_repository_slug)                                     | Slug     | The owner and repository name                      |
+| [GITHUB_REF_SLUG](docs/reference/variables.md#github_ref_slug)                                                   | Slug     | The branch or tag ref                              |
+| [GITHUB_REF_NAME_SLUG](docs/reference/variables.md#github_ref_name_slug)                                         | Slug     | The branch or tag name shown on GitHub             |
+| [GITHUB_HEAD_REF_SLUG](docs/reference/variables.md#github_head_ref_slug)                                         | Slug     | PR head branch                                     |
+| [GITHUB_BASE_REF_SLUG](docs/reference/variables.md#github_base_ref_slug)                                         | Slug     | PR base branch                                     |
+| [GITHUB_EVENT_REF_SLUG](docs/reference/variables.md#github_event_ref_slug)                                       | Slug     | Webhook Git ref                                    |
+| [GITHUB_SHA_SHORT](docs/reference/variables.md#github_sha_short)                                                 | Short    | Shortened commit SHA                               |
+| [GITHUB_EVENT_PULL_REQUEST_HEAD_SHA_SHORT](docs/reference/variables.md#github_event_pull_request_head_sha_short) | Short    | Shortened PR head commit SHA                       |
 
 All slug variables also have `_SLUG_URL` and `_CS` variants. See the [full variable reference](docs/reference/variables.md).
 
@@ -86,11 +87,8 @@ All slug variables also have `_SLUG_URL` and `_CS` variants. See the [full varia
 
 See the [troubleshooting guide](docs/how-to/troubleshooting.md) for common issues and solutions.
 
-[custom-variable]: https://github.com/step-security/github-slug-action/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=
 
 [slugify-value]: https://github.com/step/slugify-value
-[shortify-git-revision]: https://github.com/rlespinasse/shortify-git-revision
 
 [default-environment-variables]: https://docs.github.com/en/actions/reference/workflows-and-actions/variables#default-environment-variables
 [dependabot]: https://docs.github.com/en/code-security/dependabot/working-with-dependabot/keeping-your-actions-up-to-date-with-dependabot
-

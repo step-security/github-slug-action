@@ -20,12 +20,12 @@ The `SLUG` transformation applies the following steps in order:
 
 ### SLUG examples
 
-| Input | Output |
-| ----- | ------ |
-| `refs/heads/feat/new_feature` | `feat-new-feature` |
-| `refs/tags/v1.0.0` | `v1.0.0` |
-| `refs/tags/product@1.0.0-rc.2` | `product-1.0.0-rc.2` |
-| `octocat/Hello-World` | `octocat-hello-world` |
+| Input                          | Output                |
+| ------------------------------ | --------------------- |
+| `refs/heads/feat/new_feature`  | `feat-new-feature`    |
+| `refs/tags/v1.0.0`             | `v1.0.0`              |
+| `refs/tags/product@1.0.0-rc.2` | `product-1.0.0-rc.2`  |
+| `octocat/Hello-World`          | `octocat-hello-world` |
 
 Note that `.` and `_` are preserved in SLUG output.
 
@@ -35,11 +35,11 @@ The `SLUG_URL` transformation is identical to `SLUG` except that `.` and `_` are
 
 ### SLUG_URL examples
 
-| Input | SLUG | SLUG_URL |
-| ----- | ---- | -------- |
-| `refs/tags/v1.0.0` | `v1.0.0` | `v1-0-0` |
-| `rlespinasse/Hello-World.go` | `rlespinasse-hello-world.go` | `rlespinasse-hello-world-go` |
-| `refs/heads/feat/new_feature` | `feat-new-feature` | `feat-new-feature` |
+| Input                         | SLUG                         | SLUG_URL                     |
+| ----------------------------- | ---------------------------- | ---------------------------- |
+| `refs/tags/v1.0.0`            | `v1.0.0`                     | `v1-0-0`                     |
+| `rlespinasse/Hello-World.go`  | `rlespinasse-hello-world.go` | `rlespinasse-hello-world-go` |
+| `refs/heads/feat/new_feature` | `feat-new-feature`           | `feat-new-feature`           |
 
 ### When to use which
 
@@ -60,8 +60,8 @@ You can change this limit with the `slug-maxlength` input, or set it to `"nolimi
 
 The `SHORT` transformation truncates Git commit SHAs to a shorter, still-unique prefix. By default, Git determines the optimal length based on your repository size using [`git rev-parse --short`][git-revparse].
 
-| Input | Output |
-| ----- | ------ |
+| Input                                      | Output     |
+| ------------------------------------------ | ---------- |
 | `ffac537e6cbbf934b08745a378932722df287a53` | `ffac537e` |
 
 The length varies by repository because larger repositories need longer prefixes to avoid collisions. You can set a fixed length with the `short-length` input (minimum: 4).
@@ -70,8 +70,8 @@ The length varies by repository because larger repositories need longer prefixes
 
 Every `SLUG` and `SLUG_URL` variable also has a `_CS` (case-sensitive) variant that skips the lowercase step. For example:
 
-| Input | SLUG | SLUG_CS |
-| ----- | ---- | ------- |
+| Input                            | SLUG                  | SLUG_CS               |
+| -------------------------------- | --------------------- | --------------------- |
 | `refs/heads/New_Awesome_Product` | `new-awesome-product` | `New-Awesome-Product` |
 
 This is useful when the original casing carries meaning (e.g., product names).
@@ -80,9 +80,9 @@ This is useful when the original casing carries meaning (e.g., product names).
 
 The `PART` transformation splits a composite value and extracts a portion. Currently used for `GITHUB_REPOSITORY`:
 
-| Input | OWNER_PART | NAME_PART |
-| ----- | ---------- | --------- |
-| `octocat/Hello-World` | `octocat` | `Hello-World` |
+| Input                 | OWNER_PART | NAME_PART     |
+| --------------------- | ---------- | ------------- |
+| `octocat/Hello-World` | `octocat`  | `Hello-World` |
 
 PART variables preserve the original casing. They can be further transformed using SLUG or SLUG_URL suffixes (e.g., `GITHUB_REPOSITORY_OWNER_PART_SLUG`).
 

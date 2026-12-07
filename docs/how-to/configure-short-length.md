@@ -14,12 +14,12 @@ steps:
 
 ## Common values
 
-| Value | Use case |
-| ----- | -------- |
+| Value     | Use case                                          |
+| --------- | ------------------------------------------------- |
 | _(empty)_ | Let Git decide based on repository size (default) |
-| `7` | Common "small repository" length |
-| `8` | Reproduce `v3` action behaviour |
-| `4` | Minimum allowed length |
+| `7`       | Common "small repository" length                  |
+| `8`       | Reproduce `v3` action behaviour                   |
+| `4`       | Minimum allowed length                            |
 
 ## Letting Git decide (default)
 

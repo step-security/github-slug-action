@@ -1,6 +1,7 @@
 name: Release GitHub Actions
 
 on:
+  # checkov:skip=CKV_GHA_7: inputs required to select tag for manual releases
   workflow_dispatch:
     inputs:
       tag:

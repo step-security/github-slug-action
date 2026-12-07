@@ -2,10 +2,11 @@ name: Auto Cherry-Pick from Upstream
 
 on:
   workflow_run:
-    workflows: [ "Release GitHub Actions" ]
+    workflows: ["Release GitHub Actions"]
     types:
       - completed
 
+  # checkov:skip=CKV_GHA_7: inputs required to select base branch and mode for manual runs
   workflow_dispatch:
     inputs:
       base_branch:
@@ -18,7 +19,7 @@ on:
         default: "cherry-pick"
 
   pull_request:
-    types: [ opened, synchronize, labeled ]
+    types: [opened, synchronize, labeled]
 
 permissions:
   contents: write
