@@ -87,8 +87,8 @@ All slug variables also have `_SLUG_URL` and `_CS` variants. See the [full varia
 
 See the [troubleshooting guide](docs/how-to/troubleshooting.md) for common issues and solutions.
 
-
-[slugify-value]: https://github.com/step/slugify-value
-
+[custom-variable]: https://github.com/step-security/github-slug-action/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=
+[slugify-value]: https://github.com/step-security/slugify-value
+[shortify-git-revision]: https://github.com/step-security/shortify-git-revision
 [default-environment-variables]: https://docs.github.com/en/actions/reference/workflows-and-actions/variables#default-environment-variables
 [dependabot]: https://docs.github.com/en/code-security/dependabot/working-with-dependabot/keeping-your-actions-up-to-date-with-dependabot

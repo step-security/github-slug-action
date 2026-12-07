@@ -33,12 +33,12 @@ jobs:
 After the action runs, all slug variables are available as environment variables. Add a step to use them:
 
 ```yaml
-      - name: Print slug variables
-        run: |
-          echo "Repository slug: $GITHUB_REPOSITORY_SLUG"
-          echo "Branch slug:     $GITHUB_REF_SLUG"
-          echo "Short SHA:       $GITHUB_SHA_SHORT"
-        shell: bash
+- name: Print slug variables
+  run: |
+    echo "Repository slug: $GITHUB_REPOSITORY_SLUG"
+    echo "Branch slug:     $GITHUB_REF_SLUG"
+    echo "Short SHA:       $GITHUB_SHA_SHORT"
+  shell: bash
 ```
 
 For a branch named `feat/new_feature` on repository `octocat/Hello-World`, this outputs:
@@ -54,10 +54,10 @@ Short SHA:       ffac537e
 A common use case is naming deployment previews with a URL-safe branch identifier:
 
 ```yaml
-      - name: Deploy preview
-        run: |
-          echo "Deploying to https://${GITHUB_REF_SLUG_URL}.preview.example.com"
-        shell: bash
+- name: Deploy preview
+  run: |
+    echo "Deploying to https://${GITHUB_REF_SLUG_URL}.preview.example.com"
+  shell: bash
 ```
 
 The `SLUG_URL` variant replaces dots and underscores too, making it safe for subdomains.
