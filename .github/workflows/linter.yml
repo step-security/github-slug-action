@@ -27,7 +27,7 @@ jobs:
           fetch-depth: 0
 
       - name: Lint Code Base
-        uses: step-security/super-linter@v9
+        uses: step-security/super-linter@794bec997bb11fdaffb500e7ff453e2b8b091502 # v9.0.0
         env:
           VALIDATE_ALL_CODEBASE: false
           VALIDATE_GITHUB_ACTIONS_ZIZMOR: false
