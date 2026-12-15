@@ -72,42 +72,42 @@ runs:
         INPUT_SHORT_LENGTH: ${{ inputs.short-length }}
 
     # From Environment Variables
-    - uses: step-security/slugify-value@v1
+    - uses: step-security/slugify-value@276fe86075c935b78d3d41fce697b020faf587c3 # v1
       with:
         key: GITHUB_REPOSITORY
         value: ${{ github.repository }}
         prefix: ${{ inputs.prefix }}
         slug-maxlength: ${{ inputs.slug-maxlength }}
-    - uses: step-security/slugify-value@v1
+    - uses: step-security/slugify-value@276fe86075c935b78d3d41fce697b020faf587c3 # v1
       with:
         key: GITHUB_REF
         prefix: ${{ inputs.prefix }}
         slug-maxlength: ${{ inputs.slug-maxlength }}
-    - uses: step-security/slugify-value@v1
+    - uses: step-security/slugify-value@276fe86075c935b78d3d41fce697b020faf587c3 # v1
       with:
         key: GITHUB_HEAD_REF
         prefix: ${{ inputs.prefix }}
         slug-maxlength: ${{ inputs.slug-maxlength }}
-    - uses: step-security/slugify-value@v1
+    - uses: step-security/slugify-value@276fe86075c935b78d3d41fce697b020faf587c3 # v1
       with:
         key: GITHUB_BASE_REF
         prefix: ${{ inputs.prefix }}
         slug-maxlength: ${{ inputs.slug-maxlength }}
 
     # From Specific values
-    - uses: step-security/slugify-value@v1
+    - uses: step-security/slugify-value@276fe86075c935b78d3d41fce697b020faf587c3 # v1
       with:
         key: GITHUB_EVENT_REF
         value: ${{ github.event.ref }}
         prefix: ${{ inputs.prefix }}
         slug-maxlength: ${{ inputs.slug-maxlength }}
-    - uses: step-security/slugify-value@v1
+    - uses: step-security/slugify-value@276fe86075c935b78d3d41fce697b020faf587c3 # v1
       with:
         key: GITHUB_REF_NAME
         value: ${{ github.ref_name }}
         prefix: ${{ inputs.prefix }}
         slug-maxlength: ${{ inputs.slug-maxlength }}
-    - uses: step-security/slugify-value@v1
+    - uses: step-security/slugify-value@276fe86075c935b78d3d41fce697b020faf587c3 # v1
       with:
         key: GITHUB_REF_POINT
         value: ${{ env.GITHUB_HEAD_REF_RAW || env.GITHUB_REF_NAME_RAW }}
@@ -127,7 +127,7 @@ runs:
           echo "::set-output name=github-repository-owner-part::${ownerpart}"
         fi
       shell: bash
-    - uses: step-security/slugify-value@v1
+    - uses: step-security/slugify-value@276fe86075c935b78d3d41fce697b020faf587c3 # v1
       with:
         key: GITHUB_REPOSITORY_OWNER_PART
         value: ${{ steps.get-github-repository-owner-part.outputs.github-repository-owner-part }}
@@ -142,7 +142,7 @@ runs:
           echo "::set-output name=github-repository-name-part::${namepart}"
         fi
       shell: bash
-    - uses: step-security/slugify-value@v1
+    - uses: step-security/slugify-value@276fe86075c935b78d3d41fce697b020faf587c3 # v1
       with:
         key: GITHUB_REPOSITORY_NAME_PART
         value: ${{ steps.get-github-repository-name-part.outputs.github-repository-name-part }}
@@ -150,13 +150,13 @@ runs:
         slug-maxlength: ${{ inputs.slug-maxlength }}
 
     # From sha
-    - uses: step-security/shortify-git-revision@v1
+    - uses: step-security/shortify-git-revision@3be1d9f4149b1965828e9a5fecb4cd46681385d8 # v1
       with:
         name: GITHUB_SHA
         short-on-error: true
         length: ${{ steps.prefligth.outputs.PREFLIGHT_SHORT_LENGTH }}
         prefix: ${{ inputs.prefix }}
-    - uses: step-security/shortify-git-revision@v1
+    - uses: step-security/shortify-git-revision@3be1d9f4149b1965828e9a5fecb4cd46681385d8 # v1
       with:
         name: GITHUB_EVENT_PULL_REQUEST_HEAD_SHA
         revision: ${{ github.event.pull_request.head.sha }}
